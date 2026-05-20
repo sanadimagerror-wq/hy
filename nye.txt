@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HOME</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">Hire me</a>
+    <a href="page3.html">Page 3</a>
+    <a href="page4.html">Page 4</a>
+    <a href="https://drive.google.com/file/d/12hFrhLIpeaXYCoYKBsF66z_2mGdu5-yH/view" target="_blank" rel="noopener">View Resume</a>
+  </nav>
+  <main>
+    <img src="public/ema.jpg/public/HOME.jpg" alt="HOME">
+  </main>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ema - Virtual Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation at Top -->
+    <nav class="nav-top">
+        <a href="index.html">home</a>
+        <a href="about.html">about</a>
+        <a href="contact.html">contact</a>
+        <a href="subscribe.html">subscribe</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" style="background-image: url('public/ema.jpg/public/1.jpg'); background-size: cover; background-position: center; background-attachment: fixed;">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>I'm <span class="highlight">Ema</span></h1>
+                <h2>A Virtual Assistant That Helps YOU Grow</h2>
+                <p class="hero-tags">ADMIN | CUSTOMER SUPPORT | SOCIAL MEDIA SUPPORT</p>
+                <div class="hero-buttons">
+                    <a href="about.html" class="btn btn-primary">HIRE ME</a>
+                    <a href="https://drive.google.com/file/d/12hFrhLIpeaXYCoYKBsF66z_2mGdu5-yH/view?usp=sharing" target="_blank" class="btn btn-primary">DOWNLOAD RESUME</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="feature-card">
+            <h3>4+</h3>
+            <p>Years Supporting Brand & Business</p>
+        </div>
+        <div class="feature-card">
+            <h3>Creative + Operations</h3>
+            <p>Support that blends organization, content, and execution</p>
+        </div>
+        <div class="feature-card">
+            <h3>Multi-Platform</h3>
+            <p>Social media, research, customer support, and backend operations</p>
+        </div>
+    </section>
+
+    <!-- Tools Section -->
+    <section class="tools">
+        <h3>TOOLS I WORK WITH</h3>
+        <div class="tools-grid">
+            <div class="tool-icon">📱</div>
+            <div class="tool-icon">🎨</div>
+            <div class="tool-icon">📊</div>
+            <div class="tool-icon">🖼️</div>
+            <div class="tool-icon">🎯</div>
+            <div class="tool-icon">📝</div>
+            <div class="tool-icon">☁️</div>
+            <div class="tool-icon">💼</div>
+            <div class="tool-icon">🔗</div>
+            <div class="tool-icon">🎬</div>
+            <div class="tool-icon">📌</div>
+            <div class="tool-icon">✉️</div>
+            <div class="tool-icon">🗂️</div>
+            <div class="tool-icon">📊</div>
+            <div class="tool-icon">💬</div>
+            <div class="tool-icon">✨</div>
+        </div>
+    </section>
+</body>
+</html>
